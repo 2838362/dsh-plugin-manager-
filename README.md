@@ -16,9 +16,12 @@ DSH 插件管理器：侧边栏入口，实时列出第三方插件并一键开�
 # 停服务 → 安装 → 重启（安全顺序）
 netstat -ano | findstr :3080
 taskkill /PID <PID> /F
-dsh plugin --profile web add "link:D:/dsh插件/dsh-plugin-manager"
+dsh plugin --profile web add github:2838362/dsh-plugin-manager-
 # 双击 DSH Web.lnk 重启
 ```
+
+> 若从 GitHub 安装时 pnpm 提示 prepare 脚本被阻止，把输出中给出的 key 加到
+> `C:\Users\asus\.dsh\profiles\web\pnpm-workspace.yaml` 的 `allowBuilds` 下重试。
 
 ## 卸载
 
