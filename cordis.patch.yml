@@ -1,0 +1,4 @@
+# Registers the plugin manager host plugin with the Cordis kernel.
+- insert:
+    - id: plugmgr
+      name: dsh-plugin-manager

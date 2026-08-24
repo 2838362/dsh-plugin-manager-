@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Build intermediates
+.tsbuild/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
